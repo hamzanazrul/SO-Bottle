@@ -130,3 +130,298 @@
  .whatsapp-contact-options {width:100%}
  .whatsapp-contact-options .btn {width:100%}
 }
+
+/* SO Pure color direction: black navigation and energetic cobalt/violet pages. */
+:root {--story-ink:#10142f;--story-accent:#5638d4;--story-paper:#f4f3ff;--story-muted:#454667;--story-line:#d6d2fa}
+.site-header {background:#05050b!important;border-bottom:1px solid #30304a!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.logo-text {color:#fff!important;font-size:25px!important;font-weight:800!important;letter-spacing:1.4px!important;text-shadow:0 0 18px #7757ff8c}
+.brand-logo-image {width:40px;height:64px}
+.nav-links a {color:#f0efff!important;font-size:17px!important;font-weight:600!important}
+.nav-links a:hover {color:#8c7aff!important}
+.nav-actions .btn {font-size:16px!important}
+.story-intro {background:radial-gradient(ellipse at 84% 32%,#7d68ff 0%,transparent 34%),linear-gradient(118deg,#151444 0%,#3431a8 52%,#7257e8 100%);color:#fff}
+.story-intro .story-eyebrow,.story-intro .intro-description,.story-intro .intro-bottom,.story-intro .intro-caption,.story-intro .scroll-cue {color:#f3f1ff}
+.story-intro .intro-copy h1,.story-intro .intro-copy h1 span {color:#fff}
+.story-intro .intro-link {color:#fff;border-color:#d7d0ff}
+.story-intro .intro-photo {background:#fff;border:1px solid #ffffff80;box-shadow:0 30px 80px #09082f66}
+.story-intro .intro-art-word {color:#fff}
+.story-intro .intro-orbit {border-color:#ffffff5c}
+.btn-primary {background:linear-gradient(110deg,#e04ab2,#7655ff)!important;border:0!important;color:#fff!important;box-shadow:0 10px 28px #5f39cc52!important}
+.btn-primary:hover {background:linear-gradient(110deg,#f35ac4,#8c6dff)!important}
+.journey-section {background:linear-gradient(130deg,#f4f0ff,#ecebff 55%,#e4f2ff)!important;border-color:#d6d2fa!important}
+.journey-stage {background:linear-gradient(145deg,#fff 0%,#e3e7ff 55%,#f9eaff 100%)!important;border:1px solid #c6bdff!important;box-shadow:0 18px 60px #4b39a01c}
+.story-chapter h2,.story-bridge p {color:#17183f!important}.story-chapter h2 em,.story-bridge p span {color:#6949e8!important}
+.feature-card,.order-form-card,.order-preview-card {background:#fff!important;border-color:#dcd8ff!important;box-shadow:0 16px 38px #35308f16!important}
+.collection-section-wrap {background:linear-gradient(140deg,#eeecff,#e3efff 55%,#fbedff)!important}
+.bottle-slide-card {background:#fff!important;border-color:#d2cbff!important;box-shadow:0 18px 45px #4535a21c!important}
+.bottle-slide-card .slide-img-box {aspect-ratio:1!important;max-height:420px!important;background:linear-gradient(145deg,#f4f1ff,#eaf2ff)!important}
+.bottle-slide-card .slide-img-box img {object-fit:contain!important;padding:14px!important}
+.bottle-slide-card[data-bottle-id="b2"] .slide-img-box img[src*="so-pure-main"] {padding:0!important}
+.section-title {color:#191a43!important}
+.section-tag,.hero-badge {background:#e7e3ff!important;color:#4234a5!important;border-color:#c9c0ff!important}
+.form-control,.story-name-input {border-color:#cbc5ff!important;background:#fbfaff!important}
+.size-btn-pill input:checked + .pill-content,.model-option input:checked + .model-card {background:#f0edff!important;border-color:#7456ea!important}
+.trust-banner {background:linear-gradient(120deg,#e6e2ff,#e4f1ff)!important;border-color:#cfc8ff!important}
+.site-footer {background:#080817!important}
+@media(max-width:768px) {.logo-text {font-size:21px!important}.nav-links {background:#080817!important}.nav-links a {font-size:17px!important}.bottle-slide-card .slide-img-box {aspect-ratio:1!important;max-height:none!important}}
+
+/* Extend the homepage blue-violet identity through every page section. */
+:root {--story-ink:#17163f;--story-accent:#6452e8;--story-paper:#f4f3ff;--story-muted:#4b4a6e;--story-line:#d9d6ff}
+.logo-text {font-size:30px!important;font-weight:800!important;color:#fff!important;letter-spacing:1.2px;text-shadow:0 2px 20px #7664ff9c}
+.brand-trademark {font:600 10px Outfit,sans-serif;vertical-align:super;margin-left:3px;letter-spacing:.4px;color:#bdb5ff}
+.brand-logo-image {width:42px;height:68px}
+.nav-links a {font-size:17px!important;font-weight:600!important}
+.site-header {background:#05050b!important;border-color:#29283f!important}
+.story-intro .intro-art-word,.story-intro .intro-caption {display:none!important}
+.story-intro .intro-photo {transform:none!important}
+.story-intro .intro-orbit {border-color:#ffffff5c}
+.section,.order-section-wrap {background:linear-gradient(135deg,#f8f6ff,#f0efff 52%,#edf5ff)!important}
+#features-section {background:linear-gradient(130deg,#e9e6ff,#edf0ff 52%,#f4eaff)!important}
+.feature-card,.order-form-card,.order-preview-card {background:#fff!important;border-color:#d7d1ff!important;box-shadow:0 14px 36px #39309c17!important}
+.feature-icon-wrapper,.feature-icon {background:linear-gradient(135deg,#e8e4ff,#dff2ff)!important;color:#5543cc!important}
+.collection-section-wrap {background:linear-gradient(135deg,#e7e3ff,#e6f0ff 55%,#f6e8ff)!important}
+.trust-banner {background:linear-gradient(115deg,#e7e2ff,#e2f0ff 60%,#f6e9ff)!important;border-color:#d0c9ff!important}
+.order-preview-card .price-breakdown-box {background:#eeebff!important;border-color:#d8d1ff!important}
+.size-picker-grid .pill-content,.model-card,.form-control {border-color:#d1cbfa!important}
+.site-footer {background:#080817!important}
+.custom-price-note {display:block;color:#5a52a1;font-size:12px;margin-top:5px;line-height:1.5}
+.hero-rotating-bottle {transition:opacity .35s ease,transform .45s ease;will-change:opacity,transform}
+.hero-rotating-bottle.is-changing {opacity:.25;transform:scale(.97)}
+@media(max-width:768px) {.logo-text {font-size:25px!important}.brand-trademark {font-size:9px}.brand-logo-image {width:34px;height:56px}}
+@media(prefers-reduced-motion:reduce) {.hero-rotating-bottle {transition:none;will-change:auto}}
+:root {
+  --story-ink:#14133b;
+  --story-muted:#37375f;
+  --story-line:#aaa2f5;
+}
+.site-header {
+  background:#04040a!important;
+  border-bottom:1px solid #333168!important;
+}
+.nav-wrapper {min-height:96px;height:96px!important}
+.logo-text {
+  font-size:36px!important;
+  line-height:1!important;
+  font-weight:800!important;
+  letter-spacing:1.6px!important;
+  color:#fff!important;
+  text-shadow:0 2px 20px #765affc7;
+}
+.brand-trademark {font-size:12px!important;color:#c9c1ff!important}
+.brand-logo-image {width:46px!important;height:76px!important}
+.nav-links {gap:32px!important}
+.nav-links a {font-size:19px!important;font-weight:700!important;color:#fff!important}
+.nav-actions .btn {font-size:17px!important;min-height:52px}
+.story-intro {
+  background:
+    radial-gradient(ellipse at 84% 22%,#5142c9 0%,transparent 39%),
+    linear-gradient(122deg,#11103e 0%,#211d78 48%,#39239c 100%)!important;
+}
+/* Carry the cobalt/violet identity through every page section and card. */
+#features-section,
+.collection-section-wrap,
+.order-section-wrap,
+.journey-section,
+main > .section,
+main > section:not(.story-intro) {
+  background:linear-gradient(132deg,#e5e1ff 0%,#e6eaff 48%,#e2f1ff 100%)!important;
+}
+.feature-card,
+.bottle-slide-card,
+.order-preview-card,
+.order-form-card {
+  background:linear-gradient(145deg,#f1eeff 0%,#e8ebff 52%,#e6f3ff 100%)!important;
+  border-color:#bcb5ff!important;
+  box-shadow:0 16px 38px #3730a326!important;
+}
+.bottle-slide-card .slide-img-box,
+.bottle-slide-card[data-bottle-id="b2"] .slide-img-box {
+  background:linear-gradient(145deg,#ddd8ff 0%,#dce6ff 54%,#e7dcff 100%)!important;
+}
+.trust-banner {
+  background:linear-gradient(112deg,#dcd6ff 0%,#dce7ff 52%,#f0dcff 100%)!important;
+  border-color:#b5aaff!important;
+}
+.price-breakdown-box {
+  background:linear-gradient(120deg,#ddd8ff,#dceaff)!important;
+  border-color:#bdb4ff!important;
+}
+@media(max-width:768px) {
+  .nav-wrapper {min-height:82px;height:82px!important}
+  .logo-text {font-size:29px!important}
+  .brand-trademark {font-size:10px!important}
+  .brand-logo-image {width:38px!important;height:62px!important}
+  .nav-links {gap:4px!important;background:#080817!important}
+  .nav-links a {font-size:18px!important}
+  .nav-actions .btn {font-size:14px!important}
+}
+
+/* Small-screen layout refinements from phone-width review. */
+@media(max-width:768px) {
+  .nav-wrapper {width:100%;justify-content:space-between;gap:8px}
+  .brand-logo {flex:0 1 auto;min-width:0;gap:7px;white-space:nowrap}
+  .brand-logo-image {flex:0 0 auto;width:30px!important;height:50px!important}
+  .logo-text {white-space:nowrap;font-size:23px!important;letter-spacing:.5px!important}
+  .brand-trademark {font-size:9px!important}
+  .nav-actions {flex:0 1 auto;margin-left:auto;min-width:0}
+  .nav-actions .btn {min-width:0;max-width:132px;min-height:44px;padding:8px 10px!important;line-height:1.25;font-size:12px!important}
+  .menu-toggle {flex:0 0 44px}
+  .hero-grid,.intro-grid,.features-grid,.order-layout-grid,.footer-grid {min-width:0}
+  .feature-card {min-width:0;overflow-wrap:anywhere}
+  .feature-card h3 {line-height:1.45}
+  .section-header {padding-inline:4px}
+  .section-tag {max-width:100%;text-align:center}
+  .bottle-slide-card {min-width:0}
+  .slide-price-row {align-items:flex-start;gap:12px}
+  .slide-price-box {min-width:0}
+  .btn-select-bottle {max-width:48%;white-space:normal;line-height:1.35}
+  .form-control,select.form-control {width:100%;min-width:0}
+  .trust-content,.trust-content p {min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:360px) {
+  .container {padding-inline:16px}
+  .nav-wrapper {gap:5px}
+  .brand-logo {gap:5px}
+  .brand-logo-image {width:26px!important;height:44px!important}
+  .logo-text {font-size:20px!important}
+  .nav-actions .btn {max-width:112px;padding:7px 8px!important;font-size:11px!important}
+  .features-grid {grid-template-columns:minmax(0,1fr)}
+  .hero-actions {align-items:stretch;gap:10px}
+  .hero-actions .btn {flex:1 1 100%;}
+  .bottle-slide-card {flex-basis:86%}
+}
+@media(min-width:769px) and (max-width:1024px) {
+  .nav-wrapper {gap:18px}
+  .nav-links {gap:18px!important}
+  .nav-links a {font-size:16px!important}
+  .logo-text {font-size:30px!important}
+}
+/* Darken the hero and deepen supporting section gradients while preserving contrast. */
+.story-intro {
+  background:
+    radial-gradient(ellipse at 84% 20%, #4236aa 0%, transparent 38%),
+    linear-gradient(122deg, #080824 0%, #17145f 48%, #2a197d 100%) !important;
+}
+#features-section,
+.collection-section-wrap,
+.order-section-wrap,
+.journey-section,
+main > .section,
+main > section:not(.story-intro) {
+  background: linear-gradient(132deg, #d0c9f7 0%, #d2d9f5 48%, #c9e0f3 100%) !important;
+}
+.feature-card,
+.bottle-slide-card,
+.order-preview-card,
+.order-form-card {
+  background: linear-gradient(145deg, #e2dcfa 0%, #dce2f8 52%, #d8e9f7 100%) !important;
+  border-color: #a79bdd !important;
+}
+.bottle-slide-card .slide-img-box,
+.bottle-slide-card[data-bottle-id="b2"] .slide-img-box {
+  background: linear-gradient(145deg, #cbc2f0 0%, #cad6f0 54%, #d8c8ef 100%) !important;
+}
+.trust-banner {
+  background: linear-gradient(112deg, #c9c0ef 0%, #cbd8f1 52%, #dfc8ec 100%) !important;
+  border-color: #a69bd8 !important;
+}
+.price-breakdown-box {
+  background: linear-gradient(120deg, #c9c1ef, #c9d8f1) !important;
+  border-color: #a79bdd !important;
+}
+/* Darker supporting sections; all benefit cards share one identical gradient. */
+#features-section,
+.collection-section-wrap,
+.order-section-wrap,
+.journey-section,
+main > .section,
+main > section:not(.story-intro) {
+  background:linear-gradient(132deg,#a9a0e4 0%,#a5b4e1 52%,#a0c4e1 100%)!important;
+}
+#features-section .feature-card {
+  background:linear-gradient(135deg,#d3cbfa 0%,#c5d1f3 52%,#c3e0f4 100%)!important;
+  border:1px solid #a39be0!important;
+  box-shadow:0 18px 42px #20185b30!important;
+  transform-style:preserve-3d;
+  will-change:transform;
+  transition:box-shadow .25s ease,border-color .25s ease;
+}
+#features-section .feature-card:hover {
+  box-shadow:0 28px 56px #17114445!important;
+  border-color:#8378d0!important;
+}
+#features-section .feature-icon-wrapper {
+  width:76px;height:76px;border-radius:22px;
+  background:linear-gradient(145deg,#c6b9ff,#a9d6ff)!important;
+  color:#30227f!important;
+  box-shadow:inset 0 1px 0 #fff9,0 10px 22px #4432a329!important;
+  transform:translateZ(25px);
+}
+#features-section .feature-icon-wrapper svg {width:34px;height:34px}
+#features-section .feature-card h3,#features-section .feature-card p {transform:translateZ(12px)}
+.collection-section-wrap,
+.order-section-wrap,
+main > .section:not(#features-section) {
+  background:linear-gradient(132deg,#a69bdc 0%,#a2afd9 50%,#99bcdc 100%)!important;
+}
+.bottle-slide-card,.order-preview-card,.order-form-card {
+  background:linear-gradient(140deg,#d5cef2 0%,#c5d2ec 55%,#bed9ec 100%)!important;
+  border-color:#9990d2!important;
+}
+.bottle-slide-card .slide-img-box,.bottle-slide-card[data-bottle-id="b2"] .slide-img-box {
+  background:linear-gradient(145deg,#b8aee9,#b4c6e9 55%,#b3d4e9)!important;
+}
+.trust-banner {background:linear-gradient(115deg,#aaa0e0,#a4b6de 55%,#a1c4df)!important;border-color:#958bd0!important}
+.price-breakdown-box {background:linear-gradient(120deg,#c6bdeb,#bfd1ed)!important}
+.feature-card {perspective:1000px}
+@media(prefers-reduced-motion:reduce) {#features-section .feature-card {will-change:auto;transition:none}}
+#features-section .feature-card {
+  position:relative;
+  overflow:hidden;
+  transition:box-shadow .28s ease,border-color .28s ease,filter .28s ease;
+}
+#features-section .feature-card::before {
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(circle at var(--pointer-x,50%) var(--pointer-y,35%),#ffffff9c,transparent 48%);
+  opacity:0;transition:opacity .25s ease;
+}
+#features-section .feature-card:hover {
+  filter:saturate(1.14) brightness(1.035);
+  box-shadow:0 28px 56px #17114455,0 0 0 1px #ffffffa8 inset!important;
+  border-color:#7568ca!important;
+}
+#features-section .feature-card:hover::before {opacity:.8}
+#features-section .feature-icon-wrapper {transition:filter .25s ease,box-shadow .25s ease}
+#features-section .feature-card:hover .feature-icon-wrapper {
+  filter:saturate(1.25) brightness(1.08);
+  box-shadow:inset 0 1px 0 #fff,0 14px 28px #4432a344!important;
+}
+.whatsapp-feature-icon {color:#176b53;filter:drop-shadow(0 2px 3px #124d3530)}
+#features-section .feature-card:hover .whatsapp-feature-icon {color:#087b55}
+@media(prefers-reduced-motion:reduce) {#features-section .feature-card::before,#features-section .feature-card,#features-section .feature-icon-wrapper {transition:none}}
+
+/* High-contrast glowing section labels */
+.section-tag {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:10px 24px;
+  border:1px solid #8f7bff!important;
+  border-radius:999px;
+  background:linear-gradient(110deg,#34208f,#5537c8 55%,#2858ad)!important;
+  color:#fff!important;
+  font-size:17px!important;
+  line-height:1.45;
+  font-weight:800!important;
+  letter-spacing:.02em;
+  text-shadow:0 1px 3px #10083c,0 0 8px #fff9;
+  box-shadow:0 0 0 3px #7158ef20,0 0 20px #7256f288,inset 0 1px 0 #ffffff70!important;
+  animation:section-tag-glow 2.8s ease-in-out infinite alternate;
+}
+@media(max-width:768px) {.section-tag {font-size:16px!important;min-height:44px;padding:9px 18px}}
+@keyframes section-tag-glow {
+  from {box-shadow:0 0 0 3px #7158ef20,0 0 14px #7256f266,inset 0 1px 0 #ffffff70}
+  to {box-shadow:0 0 0 4px #7158ef30,0 0 24px #7256f2aa,inset 0 1px 0 #ffffff90}
+}
+@media(prefers-reduced-motion:reduce) {.section-tag {animation:none}}
